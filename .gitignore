@@ -1,0 +1,17 @@
+# Environment
+.env
+
+# Logs
+logs/
+*.log
+
+# Binaries
+*.exe
+*.out
+
+# Go build
+bin/
+vendor/
+
+# OS
+.DS_Store
